@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://najaza-enterprises.netlify.app/sitemap.xml
