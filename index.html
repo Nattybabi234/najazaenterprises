@@ -10,13 +10,66 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="pages.css">
-  <style>.brand-image{background:radial-gradient(circle at 65% 30%,#183b65,#07111f 66%);display:grid;place-items:center;padding:28px}.brand-panel{width:100%;height:100%;border:1px solid rgba(214,163,58,.45);color:#d6a33a;display:flex;flex-direction:column;align-items:center;justify-content:center}.panel-n{font:9rem/.65 'Playfair Display';text-shadow:3px 3px #382307}.panel-name{font:500 2.1rem 'Playfair Display';letter-spacing:.44em;margin:22px 0 10px;padding-left:.44em}.panel-name small{display:block;font:600 .55rem 'DM Sans';letter-spacing:.56em;text-align:center;margin-top:5px}.panel-line{width:145px;border-top:1px solid #d6a33a}.panel-tagline{font-size:.48rem;letter-spacing:.28em;margin-top:12px}</style>
+  <style>
+    .brand-image {
+      background: radial-gradient(circle at 65% 30%, #183b65, #07111f 66%);
+      display: grid;
+      place-items: center;
+      padding: 28px;
+    }
+    .brand-panel {
+      width: 100%;
+      height: 100%;
+      border: 1px solid rgba(214, 163, 58, .45);
+      color: #d6a33a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .panel-n {
+      font: 9rem/.65 'Playfair Display';
+      text-shadow: 3px 3px #382307;
+    }
+    .panel-name {
+      font: 500 2.1rem 'Playfair Display';
+      letter-spacing: .44em;
+      margin: 22px 0 10px;
+      padding-left: .44em;
+    }
+    .panel-name small {
+      display: block;
+      font: 600 .55rem 'DM Sans';
+      letter-spacing: .56em;
+      text-align: center;
+      margin-top: 5px;
+    }
+    .panel-line {
+      width: 145px;
+      border-top: 1px solid #d6a33a;
+    }
+    .panel-tagline {
+      font-size: .48rem;
+      letter-spacing: .28em;
+      margin-top: 12px;
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Najaza Enterprises home"><span class="brand-mark">N</span><span>NAJAZA <small>ENTERPRISES</small></span></a>
+    <a class="brand" href="#top" aria-label="Najaza Enterprises home">
+      <span class="brand-mark">N</span>
+      <span>NAJAZA <small>ENTERPRISES</small></span>
+    </a>
     <button class="menu-button" aria-label="Open navigation" aria-expanded="false">Menu <i></i></button>
-    <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a class="button button-small" href="contact.html">Start a project</a></nav>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a class="button button-small" href="contact.html">Start a project</a>
+    </nav>
   </header>
 
   <main id="top">
@@ -25,33 +78,157 @@
       <p class="hero-kicker">For the ideas that deserve to be seen.</p>
       <h1>Design with<br><em>direction.</em></h1>
       <p class="hero-copy">Najaza helps ambitious people and growing businesses show up with clarity, confidence and a visual presence that feels unmistakably theirs.</p>
-      <div class="hero-actions"><a class="button" href="#contact">Let’s work together <span>↗</span></a><a class="text-link" href="#services">Explore services <span>↓</span></a></div>
-      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-n">N</div>
+      <div class="hero-actions">
+        <a class="button" href="#contact">Let’s work together <span>↗</span></a>
+        <a class="text-link" href="#services">Explore services <span>↓</span></a>
+      </div>
+      <div class="hero-orbit orbit-one"></div>
+      <div class="hero-orbit orbit-two"></div>
+      <div class="hero-n">N</div>
       <div class="scroll-note">SCROLL TO EXPLORE</div>
     </section>
 
     <section class="intro" id="about">
       <p class="section-label">01 / THE NAJAZA APPROACH</p>
-      <div><h2>Thoughtful creative work,<br><em>built to move you forward.</em></h2></div>
+      <div>
+        <h2>Thoughtful creative work,<br><em>built to move you forward.</em></h2>
+      </div>
       <p class="intro-copy">Whether you need a strong identity, campaign-ready graphics or a website that turns attention into action, we blend polished design with practical thinking.</p>
     </section>
 
     <section class="services" id="services">
-      <div class="section-heading"><p class="section-label">02 / WHAT WE DO</p><h2>Make your next<br><em>move memorable.</em></h2></div>
-      <article class="service-card graphic"><div class="service-number">01</div><div class="service-content"><span class="service-icon">✦</span><h3>Graphic design</h3><p>Sharp, scroll-stopping design for the moments that put your business in front of people.</p><a href="#contact">Explore graphic design <span>↗</span></a></div><ul><li>Flyers & posters <b>from £15</b></li><li>Social media design <b>from £10</b></li><li>Menus & price lists <b>from £20</b></li><li>Event graphics <b>from £20</b></li></ul></article>
-      <article class="service-card brand-card"><div class="service-number">02</div><div class="service-content"><span class="service-icon">◇</span><h3>Branding & identity</h3><p>A considered identity that gives your business a look, voice and presence worth remembering.</p><a href="#contact">Build your brand <span>↗</span></a></div><ul><li>Logo design <b>from £25</b></li><li>Professional logo <b>from £45</b></li><li>Full brand identity <b>from £100</b></li><li>Brand kit <b>from £75</b></li></ul><div class="monogram">N</div></article>
-      <article class="service-card web-card"><div class="service-number">03</div><div class="service-content"><span class="service-icon">&lt;/&gt;</span><h3>Websites & tech</h3><p>Clean, capable digital homes designed to tell your story and support how your business grows.</p><a href="#contact">Plan your website <span>↗</span></a></div><ul><li>Landing page <b>from £75</b></li><li>Basic website <b>from £150</b></li><li>Multi-page website <b>from £350</b></li><li>E-commerce website <b>from £450</b></li></ul><div class="browser-mockup"><span></span><b>YOUR BUSINESS,<br>BEAUTIFULLY ONLINE.</b></div></article>
+      <div class="section-heading">
+        <p class="section-label">02 / WHAT WE DO</p>
+        <h2>Make your next<br><em>move memorable.</em></h2>
+      </div>
+
+      <article class="service-card graphic">
+        <div class="service-number">01</div>
+        <div class="service-content">
+          <span class="service-icon">✦</span>
+          <h3>Graphic design</h3>
+          <p>Sharp, scroll-stopping design for the moments that put your business in front of people.</p>
+          <a href="#contact">Explore graphic design <span>↗</span></a>
+        </div>
+        <ul>
+          <li>Flyers & posters <b>from £15</b></li>
+          <li>Social media design <b>from £10</b></li>
+          <li>Menus & price lists <b>from £20</b></li>
+          <li>Event graphics <b>from £20</b></li>
+        </ul>
+      </article>
+
+      <article class="service-card brand-card">
+        <div class="service-number">02</div>
+        <div class="service-content">
+          <span class="service-icon">◇</span>
+          <h3>Branding & identity</h3>
+          <p>A considered identity that gives your business a look, voice and presence worth remembering.</p>
+          <a href="#contact">Build your brand <span>↗</span></a>
+        </div>
+        <ul>
+          <li>Logo design <b>from £25</b></li>
+          <li>Professional logo <b>from £45</b></li>
+          <li>Full brand identity <b>from £100</b></li>
+          <li>Brand kit <b>from £75</b></li>
+        </ul>
+        <div class="monogram">N</div>
+      </article>
+
+      <article class="service-card web-card">
+        <div class="service-number">03</div>
+        <div class="service-content">
+          <span class="service-icon">&lt;/&gt;</span>
+          <h3>Websites & tech</h3>
+          <p>Clean, capable digital homes designed to tell your story and support how your business grows.</p>
+          <a href="#contact">Plan your website <span>↗</span></a>
+        </div>
+        <ul>
+          <li>Landing page <b>from £75</b></li>
+          <li>Basic website <b>from £150</b></li>
+          <li>Multi-page website <b>from £350</b></li>
+          <li>E-commerce website <b>from £450</b></li>
+        </ul>
+        <div class="browser-mockup">
+          <span></span>
+          <b>YOUR BUSINESS,<br>BEAUTIFULLY ONLINE.</b>
+        </div>
+      </article>
     </section>
 
-    <section class="statement"><p>Beautiful work should do more than look good.</p><h2>It should make your<br><em>business feel possible.</em></h2></section>
+    <section class="statement">
+      <p>Beautiful work should do more than look good.</p>
+      <h2>It should make your<br><em>business feel possible.</em></h2>
+    </section>
 
-    <section class="process" id="process"><div><p class="section-label">03 / HOW WE WORK</p><h2>A simple process.<br><em>A stronger result.</em></h2></div><ol><li><span>01</span><div><h3>Discover</h3><p>We get clear on your goals, audience and the feeling your brand needs to create.</p></div></li><li><span>02</span><div><h3>Create</h3><p>Ideas become focused, distinctive design — with room for thoughtful refinement.</p></div></li><li><span>03</span><div><h3>Elevate</h3><p>You leave with work you can use confidently, and a presence ready for what’s next.</p></div></li></ol></section>
+    <section class="process" id="process">
+      <div>
+        <p class="section-label">03 / HOW WE WORK</p>
+        <h2>A simple process.<br><em>A stronger result.</em></h2>
+      </div>
+      <ol>
+        <li>
+          <span>01</span>
+          <div>
+            <h3>Discover</h3>
+            <p>We get clear on your goals, audience and the feeling your brand needs to create.</p>
+          </div>
+        </li>
+        <li>
+          <span>02</span>
+          <div>
+            <h3>Create</h3>
+            <p>Ideas become focused, distinctive design — with room for thoughtful refinement.</p>
+          </div>
+        </li>
+        <li>
+          <span>03</span>
+          <div>
+            <h3>Elevate</h3>
+            <p>You leave with work you can use confidently, and a presence ready for what’s next.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-    <section class="brand-showcase"><div class="brand-image" aria-label="Najaza Enterprises brand mark"><div class="brand-panel"><span class="panel-n">N</span><span class="panel-name">NAJAZA<small>ENTERPRISES</small></span><span class="panel-line"></span><span class="panel-tagline">CREATIVE DIGITAL SOLUTIONS</span></div></div><div><p class="section-label">THE NAJAZA STANDARD</p><h2>Creative, professional,<br><em>unmistakably you.</em></h2><p>Every project gets the same care: a refined eye, straightforward communication and design created to earn its place in your business.</p></div></section>
+    <section class="brand-showcase">
+      <div class="brand-image" aria-label="Najaza Enterprises brand mark">
+        <div class="brand-panel">
+          <span class="panel-n">N</span>
+          <span class="panel-name">NAJAZA<small>ENTERPRISES</small></span>
+          <span class="panel-line"></span>
+          <span class="panel-tagline">CREATIVE DIGITAL SOLUTIONS</span>
+        </div>
+      </div>
+      <div>
+        <p class="section-label">THE NAJAZA STANDARD</p>
+        <h2>Creative, professional,<br><em>unmistakably you.</em></h2>
+        <p>Every project gets the same care: a refined eye, straightforward communication and design created to earn its place in your business.</p>
+      </div>
+    </section>
 
-    <section class="contact" id="contact"><p class="section-label">04 / LET’S CREATE</p><h2>Ready to bring your<br><em>vision to life?</em></h2><p>Tell us what you’re building. We’ll help you make it real.</p><a class="button button-light" href="mailto:layeninathania@gmail.com">Start a conversation <span>↗</span></a><div class="contact-details"><a href="tel:+447408710467">07407 810467</a><a href="mailto:layeninathania@gmail.com">layeninathania@gmail.com</a><a href="https://instagram.com/najaza.enterprises" target="_blank" rel="noreferrer">@najaza.enterprises</a></div></section>
+    <section class="contact" id="contact">
+      <p class="section-label">04 / LET’S CREATE</p>
+      <h2>Ready to bring your<br><em>vision to life?</em></h2>
+      <p>Tell us what you’re building. We’ll help you make it real.</p>
+      <a class="button button-light" href="mailto:layeninathania@gmail.com">Start a conversation <span>↗</span></a>
+      <div class="contact-details">
+        <a href="tel:+447408710467">07407 810467</a>
+        <a href="mailto:layeninathania@gmail.com">layeninathania@gmail.com</a>
+        <a href="https://instagram.com/najazaenterprises" target="_blank" rel="noreferrer">@najazaenterprises</a>
+      </div>
+    </section>
   </main>
-  <footer><a class="brand" href="#top"><span class="brand-mark">N</span><span>NAJAZA <small>ENTERPRISES</small></span></a><p>© <span id="year"></span> Najaza Enterprises</p><p>Design. Develop. Elevate.</p></footer>
+
+  <footer>
+    <a class="brand" href="#top">
+      <span class="brand-mark">N</span>
+      <span>NAJAZA <small>ENTERPRISES</small></span>
+    </a>
+    <p>© <span id="year"></span> Najaza Enterprises</p>
+    <p>Design. Develop. Elevate.</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
